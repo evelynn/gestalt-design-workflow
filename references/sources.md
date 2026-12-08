@@ -49,4 +49,4 @@ The workflow and its wording are maintained here and run without those tools ins
 
 ## Scope of this implementation
 
-Gestalt's public contribution here is the explore-then-direct approach. The comparison criteria, two-to-three option default, handoff format, and rendered verification steps are authoring decisions for this portable skill. The benchmark contributes evaluation ideas and examples. Neither source establishes a required option count or a fixed list of forbidden elements for the Gestalt model. The implementation has no dependency on Gestalt model access, API credentials, or internal prompts.
+Gestalt's public contribution here is the explore-then-direct approach. The design master, reference record, handoff format, and rendered verification steps are authoring decisions for this portable skill. The benchmark contributes evaluation ideas and examples. Neither source establishes a required option count or a fixed list of forbidden elements for the Gestalt model. The implementation has no dependency on Gestalt model access, API credentials, or internal prompts.

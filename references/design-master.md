@@ -6,14 +6,27 @@ A design master is a short specification of the choices a builder needs to repro
 
 1. Establish the user task, the failure or opportunity, and which strengths the work must carry forward. Use the existing screen at realistic widths, the actual content and controls, and any supplied observations. For new work, use the brief, assets, and relevant task references.
 2. Check an important assumption against the source. When another explanation would lead to a different design, examine the relevant use case and compare plausible treatments. Decide up front what would count as an improvement and what regression would rule a direction out.
-3. Check the candidate at the right level. A layout sketch, a full-size text and color specimen, or a small representative region can resolve a design decision. Compare with the baseline or alternatives at matching widths, content and state. Ask which makes the task and the next step easier to understand. For substantial work, use independent review when available and avoid giving the reviewer the desired answer.
+3. Use relevant existing examples to check the direction. Inspect existing screens at their intended size or read the exact component and token documentation. Compare visual decisions against the actual content, task, and states. For substantial work, use independent review of the existing evidence and written decisions when available.
 4. Choose the direction and record the master before production UI edits. Implement from it. Use the rendered build to check the specified visual and functional outcomes and resolve any implementation discrepancies.
+
+## Reference evidence
+
+Choose references for the same user job or for a specific reusable design decision. Inspect an actual rendered reference before making claims about its composition, typography, palette, or interaction. If an output cannot be inspected, use its materials only for what they establish, such as a documented workflow or benchmark outcome. Design system documentation can support a token role or component behavior. The project's existing interface can support preserving a familiar pattern.
+
+For each consequential choice, record **source and observed detail → user need → what carries over or changes → implementation check**. Link the specific screen or section when possible. Mark new project decisions as such. Compare the implemented screen at equivalent widths and states before judging visual impact. Keep the record compact.
+
+| Bridge-X decision | Evidence and application |
+| --- | --- |
+| Outline the decisions before writing UI | Gestalt's public announcement describes exploring design directions and then directing coding models. Use it as process guidance. |
+| Put the pending decision near the report overview | The original Bridge-X report supplied the chapter navigation, governance outcome and next V3 milestone. The placement of a decision brief next to the chapter list is a project design choice. |
+| Set separate sizing for the cover title and detailed checklist | [Carbon's type roles](https://www.carbondesignsystem.com/building-blocks/foundations/typography/type-sets) inform the role-based approach. The Bridge-X font and sizes respond to its Korean content and dense checklist. |
+| Assign stable color and spacing roles | [USWDS design tokens](https://designsystem.digital.gov/design-tokens/) inform grouping the choices. Bridge-X chooses the actual colors and gaps for navigation, selection and pending status. |
 
 ## What to record
 
 | Area | Decisions |
 | --- | --- |
-| Type | Font and fallback, size, line height, weight and appropriate line width for page title, section title, body, label and key data. Show long real content and numeric units at actual size. |
+| Type | Font and fallback, size, line height, weight and appropriate line width for page title, section title, body, label and key data. Use long real content and numeric units to check the stated line width and scale. |
 | Color | Canvas, surface, primary text, secondary text, action, data and status roles. Check the actual foreground and background pairs and use labels or shape cues alongside meaningful color. |
 | Spacing and layout | Gaps within a group, between groups, and around a section. Define the content order, column widths, and how they change on narrower screens. |
 | Patterns and states | Use the existing components where appropriate. Specify the main decision panel, controls, data presentation, and relevant focus, empty, error and expanded states. |

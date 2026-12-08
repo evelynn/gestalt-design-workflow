@@ -27,13 +27,13 @@ For each high-priority item, write a short chain of **user need → information 
 ## Keep the same job across options
 
 - Compare candidates with the same audience, primary task, scope, relevant data, and UI state. A structural change earns its place through a better result on that same task.
-- For a redesign, inspect working controls and the strongest visible elements before drawing. Carry the functions and content the task relies on into the candidate whenever the user requests implementation. In a representative mockup, show where those controls and states belong and label any interaction that is still simulated. A shared screenshot does not confirm functionality outside what it shows.
+- For a redesign, inspect working controls and the strongest visible elements before implementation. Record the functions and content the task relies on in the design master. Preserve them through implementation and verify the relevant states.
 - Check scope fit before visual preference. Put a candidate back into revision when it drops a required function, solves a different job, hides essential information, or leaves the requested improvement unsupported. Record the specific miss and use it to guide the next design.
 
 ## Improve the result
 
 - Use the existing screen as evidence of strengths and weaknesses. Keep its effective choices in a revised design where they help the task. Make the improvement tangible through composition, writing, hierarchy, typography, imagery, or behavior. When a candidate loses a useful strength, revise the weak area and compare again.
-- Move toward a stronger in-scope design when the current candidate falls short. For substantial design work, establish the chosen design and design master before a full build. Use a representative study when visual evidence is needed or requested. Confirm the direction unless the user asked to build directly. When a limitation prevents verifying a change, show the best completed work, state the specific limitation, and identify which checks remain open.
+- Move toward a stronger in-scope design when the current candidate falls short. For substantial design work, establish the chosen direction and design master before the build. Use existing examples to support visual decisions. Ask only when an unresolved material choice changes the task, scope, or design outcome. When a limitation prevents verifying a change, show the best completed work, state the specific limitation, and identify which checks remain open.
 - Report the requested outcome, the visible improvement, and proof such as a matched capture or a tested interaction. Use “unverified” for visual quality or behavior proven only by a design description.
 
 ## Example: redesign an executive monthly report
