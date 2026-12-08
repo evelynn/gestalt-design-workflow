@@ -1,0 +1,14 @@
+interface:
+  display_name: Gestalt Design Workflow
+  short_description: Explore design directions and guide implementation
+  default_prompt: Use $gestalt-design-workflow to explore design directions, choose
+    one, and implement the website.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

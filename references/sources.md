@@ -1,0 +1,20 @@
+# Sources and attribution
+
+Public material checked on 2026-12-08.
+
+## Gestalt by The Creativity Company
+
+- [Official Gestalt site](https://gestalt.stream/) presents exploration as central to its design approach and links access through an email request.
+- [Ben South's launch announcement](https://x.com/bnj/status/2128237377483350340) describes working through a design, exploring possibilities, and directing coding models to implement the resulting direction. [Publicly readable copy](https://www.nitter.gq/bnj/status/2128237377483350340).
+- The launch thread contains requests and outputs. The [Opendoor redesign replay](https://gestalt.stream/d/9c7e4c0c-13e5-5497-8b13-64f0ae87a1c0) and the [Allo poster-maker replay](https://gestalt.stream/d/7a7fc9e4-32d7-46a0-ace0-70f2a5adcb4e) document two different types of brief. The launch labels and replay links establish that they were shown. The replay UI is client-rendered, so the text review did not establish every scene, implementation detail, or visual characteristic.
+
+## Benchmark research
+
+- [Frontier Design methodology](https://contralabs.com/frontierdesign/methodology) describes briefing, designer exploration of three moodboard directions for human reference outputs, then build and feedback. It also describes its separate preference, rubric, and AI-pattern evaluation measures.
+- [Frontier Design research article](https://contralabs.com/frontierdesign/blog) gives examples of frequently observed AI design patterns. Its published examples include redundant heading labels, selective italic emphasis, decorative section numbering, and ubiquitous cards. They serve as inspection prompts. Consider context and function before changing an element.
+- [Frontier Design rubric](https://contralabs.com/frontierdesign/rubric) is the benchmark's execution-quality reference. Consult it for detailed reviews. This skill uses observable checks and does not reproduce the benchmark's scoring system.
+- [DesignBench release record](https://designbench.com/releases/) documents the public announcement on December 2, 2026. [Rohtext launch coverage](https://rohtext.de/ki/gestalt-enttarnt-ben-south-enthullt-design-ki) corroborates the high-level division between design exploration and coding.
+
+## Scope of this implementation
+
+Gestalt's public contribution here is the explore-then-direct approach. The comparison criteria, two-to-three option default, handoff format, and rendered verification steps are authoring decisions for Codex. The benchmark contributes evaluation ideas and examples. Neither source establishes a required option count or a fixed list of forbidden elements for the Gestalt model. The implementation has no dependency on Gestalt model access, API credentials, or internal prompts.

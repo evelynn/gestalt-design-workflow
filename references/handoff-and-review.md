@@ -1,0 +1,40 @@
+# Handoff and review
+
+## Direction card
+
+Write one short paragraph per viable candidate. Include the concept, first visible content, main structure, primary interaction, visual choices, and the tradeoff at smaller widths. Compare options using the facts in the brief. For example, a course site with supplied syllabus content could lead with a syllabus preview, a learner outcome, or an interactive sample. Those options change the order and user path. Choose based on what the audience needs to make a decision and what content actually exists.
+
+## Brief for the coding pass
+
+Fill only fields relevant to the job. Use concrete constraints and references to assets or project files. Keep any unresolved assumptions visible.
+
+- **Goal and scope** — Route or component, audience, primary user action, and what current behavior or visual identity the brief calls to preserve.
+- **Chosen direction** — One sentence describing the composition and why it fits the brief.
+- **Content hierarchy** — Wide-screen structure, narrow-screen reading order, headings and supporting content, and placement of the primary action.
+- **Visual system** — Existing tokens or explicit typography, color, spacing, and image treatment. Identify supplied or licensed assets by path. Use honest labels and copy.
+- **Components and interactions** — Name the pieces to reuse or build. Specify input, keyboard and focus behavior, and data and states relevant to the feature.
+- **Acceptance checks** — Include observable conditions for content, layout and the primary user flow, with viewport or state where it matters.
+
+Example micro-brief for a course page:
+
+> Show the course title, audience, and enrollment action together, followed by a concrete syllabus preview. On mobile, place the action before the syllabus. Reuse the site's typography and form controls. Open the existing enrollment form and preserve validation. Verify at the project's phone and desktop widths that the title and action read in order, the syllabus does not overflow, and the form can be completed by keyboard.
+
+## Rendered review
+
+| Check | What to observe |
+|---|---|
+| First view | Can a person identify the product or page and find the primary action? |
+| Content | Do headings, copy, imagery, and interactions describe the same product and real scope? |
+| Structure | Do spacing, typography, groups, and affordances express the hierarchy? Can decorative labels or wrappers be removed without losing meaning? |
+| Responsive layout | Confirm wrapping, overflow, reading order, and action placement at relevant narrow and wide widths. |
+| Primary flow | Run the actual interaction. Check relevant focus, errors, empty states, and confirmations. |
+| Evidence | Report the screen, viewport, state, and outcome. Mark any unavailable preview or interaction check explicitly. |
+
+## Launch review
+
+| Check | What to verify |
+|---|---|
+| Action label and outcome | Activate the primary control in a safe test state. Compare its visible label with the next screen or state, and verify what the user has actually completed. Check relevant errors and confirmations. If “Reserve” only selects a date, label the control “Select date” or make the later reservation step explicit. Record the label, actual outcome, route or selector, and whether the flow was exercised. Mark a live outcome unverified when only source inspection or a mock is available. |
+| Visual priority | Inspect the primary action and its surrounding elements at narrow and wide viewports. Flag a card, border, badge, or heading treatment when it gives secondary information comparable visual weight or makes the main action harder to find. For example, a location note and a booking form may compete if both receive the same prominent card treatment. Record the viewport, the competing elements, and the smallest adjustment that restores the hierarchy. |
+
+For a review-only request, rank findings by user impact and cite the observed evidence. For an implementation request, fix in-scope defects and repeat affected checks.

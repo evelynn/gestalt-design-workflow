@@ -1,2 +1,34 @@
-# gestalt-design-workflow
-Codex skill for exploring web design directions, guiding implementation, and reviewing launch readiness.
+# Gestalt Design Workflow
+
+웹사이트와 앱의 디자인 방향을 탐색하고, 선택한 방향을 구현 브리프로 바꾼 뒤, 실제 화면에서 검증하는 Codex 스킬입니다.
+
+The Creativity Company의 Gestalt 공개 발표에서 설명한 디자인 탐색과 구현 지시 흐름을 바탕으로 구성했습니다. 작업 분량에 따른 탐색 범위, 구현 브리프 양식, 출시 전 검수 기준은 이 스킬의 자체 구현입니다. Gestalt API나 계정은 필요하지 않습니다.
+
+## 작업 흐름
+
+1. **요구사항 정리** — 대상 사용자, 주요 행동, 콘텐츠와 기존 프로젝트 제약을 파악합니다.
+2. **디자인 방향 탐색** — 새 화면이나 큰 개편에서는 정보 구조나 사용자 흐름이 다른 방향을 비교합니다.
+3. **방향 결정** — 사용자 경로, 브랜드, 접근성, 반응형 동작과 구현 가능성을 기준으로 방향을 정합니다.
+4. **구현 브리프 작성** — 콘텐츠 순서, 컴포넌트와 상태, 반응형 동작, 접근성, 완료 기준을 정리합니다.
+5. **화면 검증** — 좁은 화면과 넓은 화면에서 주요 사용자 흐름을 검증합니다. 출시 전에는 버튼 문구가 실제 동작과 일치하는지, 장식 요소가 주요 행동을 가리는지 확인합니다.
+
+## 설치 및 사용
+
+이 저장소의 스킬 파일을 참고 문서와 함께 유지하세요. Codex가 이미 사용하는 스킬 디렉터리에 `gestalt-design-workflow` 폴더로 추가하거나, 현재 작업에서 Codex에 이 저장소의 `SKILL.md`를 읽고 적용하라고 요청할 수 있습니다.
+
+예시 요청
+
+> 이 프로젝트에 Gestalt Design Workflow를 적용해 줘. 랜딩 페이지 방향을 비교하고, 가장 적합한 안을 구현한 뒤 모바일과 데스크톱에서 주요 행동을 확인해 줘.
+
+> 예약 페이지를 출시 전 관점에서 검수해 줘. 버튼 문구와 클릭 결과를 대조하고, 발견한 문제와 재현 조건만 알려줘.
+
+## 포함된 파일
+
+| 파일 | 내용 |
+|---|---|
+| [SKILL.md](SKILL.md) | 적용 범위와 작업 절차 |
+| [구현 브리프와 검수 체크리스트](references/handoff-and-review.md) | 작업 인수인계 양식, 화면 검증, 출시 전 점검 |
+| [출처와 적용 범위](references/sources.md) | Gestalt 공식 발표, 데모, Frontier Design Benchmark |
+| [agents/openai.yaml](agents/openai.yaml) | 스킬 표시 이름과 호출 예시 |
+
+공개 발표와 데모는 [Gestalt 공식 사이트](https://gestalt.stream/)에서, 평가 방법은 [Frontier Design Benchmark](https://contralabs.com/frontierdesign/methodology)에서 확인할 수 있습니다.
