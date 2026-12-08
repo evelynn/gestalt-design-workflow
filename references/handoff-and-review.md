@@ -4,6 +4,16 @@
 
 Write one short paragraph per viable candidate. Include the concept, first visible content, main structure, primary interaction, visual choices, and the tradeoff at smaller widths. Compare options using the facts in the brief. For example, a course site with supplied syllabus content could lead with a syllabus preview, a learner outcome, or an interactive sample. Those options change the order and user path. Choose based on what the audience needs to make a decision and what content actually exists.
 
+## Mockup review
+
+Before the full build, mock up one representative screen per candidate direction. Pick the screen with the most information or the hardest layout, because a direction that works there usually carries to simpler screens.
+
+- Use the real content, numbers, and labels of that screen. Placeholder text hides density and wrapping problems.
+- Render every candidate at the same viewport and state, and present the screenshots side by side with one line per candidate: the concept and what makes it specific to this product.
+- Ask the user to choose, combine, or reject. Record the choice and the user's comments in the brief's chosen direction. A preference for one mockup is the user's call, not the agent's.
+- If the user says a mockup looks generic or AI-made, ask which part reads that way when it is unclear, and revise the mockup rather than adding rules to the full build.
+- After approval, extract the mockup's type scale, color roles, spacing, and component styles into one shared stylesheet or token set that the full build reuses.
+
 ## Brief for the coding pass
 
 Fill only fields relevant to the job. Use concrete constraints and references to assets or project files. Keep any unresolved assumptions visible.
