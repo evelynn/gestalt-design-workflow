@@ -17,7 +17,7 @@ The goal is a visually compelling, coherent, and usable screen for the intended 
 ## 2. Develop and choose a visual direction
 
 - For substantial work, explore two or three options that differ in composition, reading order, or interaction. Explain how each option serves this product. Decide what should attract the eye, how typography and imagery support it, and what the next section or state should communicate.
-- Choose the direction for audience fit, visual character, craft, clarity, and feasibility. For refinement, decide whether the screen needs clearer organization, richer visual treatment, restraint, or a combination in specific areas. Allow product-appropriate richness, including photography, color, expressive type, or dense information.
+- Choose the direction for audience fit, visual character, craft, clarity, and feasibility. Assign distinct roles to large surfaces, brand color, data highlights, and status using [Color roles](references/visual-direction.md#color-roles). For refinement, decide whether the screen needs clearer organization, richer visual treatment, restraint, or a combination in specific areas. Allow product-appropriate richness, including photography, color, expressive type, or dense information.
 - Ground the direction in the actual product, its content, or distinctive assets. Test whether a change of brand name alone would make the same concept fit an unrelated product. If so, make a more specific decision about layout, the main artifact, or how information is presented. Draw on the user's visual references when available. Follow the required visual scope and device sizes.
 
 ## 3. Implement the direction
@@ -34,4 +34,4 @@ The goal is a visually compelling, coherent, and usable screen for the intended 
 ## 5. Run launch or pattern checks as relevant
 
 - For launch/readiness reviews or explicit pattern audits, use [Benchmark-based design review](references/benchmark-review.md). Record a pattern finding only when its use creates an observable problem here. Keep conventions that support meaning, brand, navigation, or comparison. Treat stylistic observations without a demonstrated issue as optional.
-- Prioritize task blockers, misleading results, and accessibility barriers. Trace control labels to actual outcomes in a safe test state. For explicit scored comparisons, use the reference's common criteria and report unverified items. Treat frequency and count as context for review.
+- During launch review, check whether repeated accents still distinguish data, status, and actions at the rendered sizes. Use readable labels or other redundant cues where color communicates meaning. Prioritize task blockers, misleading results, and accessibility barriers. Trace control labels to actual outcomes in a safe test state. For explicit scored comparisons, use the reference's common criteria and report unverified items. Treat frequency and count as context for review.

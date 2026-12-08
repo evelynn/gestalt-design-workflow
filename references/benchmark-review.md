@@ -32,6 +32,18 @@ These observations compare the named model's pages with other model pages in the
 | Hero text dominates supporting details | A headline taller than four times the body text appeared on all Kimi K3.1 Pro pages in the article vs. 62% elsewhere. | A title wraps into several lines, crowds out the explanation or button, or clips with zoom or long labels. | Check wrapping and the position of useful content on supported screens. Use a responsive heading size and allow content to flow naturally. A large headline can work when it still leaves room for the task. |
 | Center alignment across every section | DeepSeek V4 Pro centered every section heading on 44% of its pages vs. 1% of other labs' pages. | Long sections, forms, or comparable rows have inconsistent reading starts because each block is centered. | Align headings, fields, and comparison rows to stable reading edges. Keep centered treatment where it serves a short introduction or another deliberate composition. |
 
+## Palette defaults and role collisions
+
+The [Anthropic Frontend Design guide](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) identifies a very dark surface with a vivid yellow-green or red accent as a recurring default in generated designs. The guide also describes a cream surface paired with a high-contrast serif and a terracotta accent. Assess the color, typography, and composition together. A random hue swap can leave the same generic design. This is a qualitative design observation. Separately, [Recolor's CSS study of 1,000 highly linked homepages](https://recolor.page/research/colors-of-the-web-2026/) put blue first for 49%, green for 4.5%, and lime for 2.2% of its sample. The study used the HTML and CSS delivered by the server without running page scripts, and classified the main hue using its own method. Use these figures for context about the sample. They do not estimate the share of AI output using any color, apply to internal dashboards, or indicate preference.
+
+| Review case | Look for | Change when it improves the screen |
+| --- | --- | --- |
+| Ready-made palette repeated across unrelated projects | Very dark surfaces and vivid accents appear despite a different brand, product, or audience. | Derive the surfaces, text, and focal color from this brief. A vivid green treatment can fit a real brand or intentional expressive direction. |
+| One color has too many roles | The same accent signals a brand element, the current month, a progression button, and an attention status. Verify whether a reader can tell these roles apart at a glance. | Give emphasis to the most important measure or action. Use clear text, contrast, and distinct state treatments. Keep brand color where it adds character. |
+| Color obscures comparison or state | Bars showing the same measure use several equally salient colors, or a warning can only be identified by color. | Keep consistent bar treatment for comparable values, highlight the selected series deliberately, and pair key state colors with labels, markers, or another visible cue. |
+
+Judge the proposed palette on hierarchy, brand fit, legibility, and the user's task. Use [WCAG use of color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html) and [Government Analysis Function guidance for chart colors](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-colours-in-charts/) for non-color cues and selective highlights.
+
 ## Inspect the parts users interact with
 
 Use the following as practical review cases. They are derived from usability and accessibility guidance in the sources below. Contra's model percentages do not apply to these cases.

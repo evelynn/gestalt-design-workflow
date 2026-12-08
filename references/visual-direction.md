@@ -25,11 +25,38 @@ Use this guide for new screens, redesigns, and visual refinement. Aim for a scre
 | Composition | Focal point, first-screen arrangement, primary and secondary reading order, image or content proportions, and mobile rearrangement |
 | Typography | Display, body, and supporting roles, line length, leading, hierarchy, and how long titles wrap |
 | Assets | The image, product view, graphic, or text composition to use, including crop, scale, alignment, and reason for its placement |
-| Color and surfaces | Brand colors and where they carry attention, status, atmosphere, or grouping. Use accessible color contrast. |
+| Color and surfaces | Palette roles for surfaces, text, brand, selected data, categories, and status, with contrast and non-color cues where needed. |
 | Rhythm and finish | Section pacing, alternating density where it fits, alignment, spacing, and typography or image details that create continuity |
 | Interaction | The main action and its placement, accessible feedback, and any transitions that help explain a change in state |
 
 Plan a concrete improvement for each material weakness. A catalog can gain craft from stronger product crops and clearer comparison rows while keeping its cards. A dashboard can improve through readable density and aligned numbers. A landing page may benefit from a compelling first-screen image or product view. Match the treatment to the actual task. Avoid swapping one common recipe for another by checking the new screen against the same product story, not a favored palette or layout.
+
+## Color roles
+
+Start from the brand, subject, and what people need to compare. Inspect which colors cover the largest areas and which accents recur. A saturated brand-led site can use expressive color confidently. A data-heavy report can make useful comparisons with quieter surfaces and a vivid focal mark. Choose by context.
+
+| Role | Design decision |
+| --- | --- |
+| Base surfaces, text, and dividers | Set enough contrast to read the hierarchy. Choose neutral or branded surfaces based on the brief and where attention should sit. |
+| Brand and editorial atmosphere | Give color to a recognizable logo, image, section, or brand treatment. Check whether large saturated areas pull focus away from the task. |
+| Data comparison | Use a consistent fill and scale for marks that encode the same measure. Use a distinguishable treatment for the selected period or series. Keep labels and values available independently of color. |
+| Semantic state | Reserve status treatment for a real state such as success, warning, or error. Pair the color with words, an icon, or another visible cue. Keep action and status roles distinguishable. |
+
+### Match color to the work
+
+| Screen purpose | What color should help users do | Possible treatment |
+| --- | --- | --- |
+| Executive report or analytics | Find the main result, compare equivalent values, and spot the selected period. | Give the main result a readable hierarchy. Use one consistent treatment for comparable data, a distinct selection cue, and genuinely different colors for separate categories when needed. |
+| Operations dashboard or admin tool | Scan dense rows, detect exceptions, and distinguish current selection from system state. | Keep repeated rows calm and reserve prominent status treatments for real states. Pair status with labels and use a different cue for row selection. Useful density can stay visible. |
+| Forms, booking, billing, or checkout | Identify the next step, distinguish an error from a commitment, and read terms before acting. | Give the primary action a stable treatment. Use field-level feedback and readable labels for errors, totals, consent, and confirmations. |
+| Marketing, portfolio, or campaign | Recognize the subject or brand and understand the offer. | Build around supplied brand colors, a product image, or an editorial image treatment. Strong color can carry the story when it supports the composition and content. |
+| Documentation, public information, or long-form reading | Read comfortably, find links, and recognize notices or updates. | Use clear text contrast and recognizable link styles. Use color for useful navigation, examples, or notices with visible labels. |
+
+Treat these as decision examples. Choose from the actual brand, visual assets, key reading or interaction task, and viewing conditions. Test the alternative at the same site width and page state. Compare how much space the largest colored surface takes, whether the eye still finds the important content, and whether action, selection, and status read distinctly.
+
+For a corporate report, a useful comparison is whether the main value still stands out when chart history is subdued and only the selected period has an accent. Where several business bars show one measure, use a common fill and let the labeled lengths convey the comparison. If brand green is required, place it intentionally and keep warnings and selection distinguishable.
+
+At review, look at the full page first. If a dark backdrop and a high-chroma accent recur in the hero, navigation, chart, and statuses, name the specific collision and keep or reassign the color based on function. Changing the hue alone leaves the same hierarchy. Confirm the important labels and controls in the rendered state, then check applicable text or non-text contrast and non-color cues. See [palette observations](benchmark-review.md#palette-defaults-and-role-collisions) for evidence and review cases.
 
 ## Compare and refine
 

@@ -23,6 +23,13 @@ Public material checked on 2026-12-08.
 
 The workflow and its wording are maintained here and run without those tools installed.
 
+## Color and data visualization
+
+- [Recolor, The Colors of the Web 2026](https://recolor.page/research/colors-of-the-web-2026/) — color prevalence in the server-delivered CSS of a sample of highly linked homepages. Treat this as descriptive sample data.
+- [UK Government Analysis Function, Data visualisation: colours](https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-colours-in-charts/) — highlight selected marks and keep comparison and labels legible.
+- [IBM Carbon, Data visualization color palettes](https://www.carbondesignsystem.com/building-blocks/data-visualization/color-palettes) — select a palette suited to discrete categories, ordered values, or other data relationships.
+- [W3C, Understanding use of color](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html) — use a visible cue alongside color where color communicates information.
+
 ## User impact and review scoring
 
 [Benchmark-based design review](benchmark-review.md) documents its source snapshot and citations for visual complexity, usability, accessibility, and deceptive patterns. Its optional comparison score evaluates observed screen issues on the same criteria across versions.
