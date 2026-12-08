@@ -1,6 +1,6 @@
 # Sources and attribution
 
-Public material checked on 2026-12-08.
+Public material checked on 2026-12-09.
 
 ## Gestalt by The Creativity Company
 
@@ -14,6 +14,19 @@ Public material checked on 2026-12-08.
 - [Frontier Design research article](https://contralabs.com/frontierdesign/blog) gives examples of frequently observed AI design patterns. Its published examples include redundant heading labels, selective italic emphasis, decorative section numbering, and ubiquitous cards. They serve as inspection prompts. Consider context and function before changing an element.
 - [Frontier Design rubric](https://contralabs.com/frontierdesign/rubric) is the benchmark's execution-quality reference. Consult it for detailed reviews. This skill uses observable checks and does not reproduce the benchmark's scoring system.
 - [DesignBench release record](https://designbench.com/releases/) documents the public announcement on December 2, 2026. [Rohtext launch coverage](https://rohtext.de/ki/gestalt-enttarnt-ben-south-enthullt-design-ki) corroborates the high-level division between design exploration and coding.
+
+## Why the benchmark result matters for this workflow
+
+[Frontier Design leaderboard](https://contralabs.com/frontierdesign/leaderboard) lists Gestalt first in blind professional-designer preference, at Elo 1,941 and 90% head-to-head win rate across 453 votes on the model. The panel recorded 5,454 blind votes by 50 designers across 33 briefs. GPT-6.2 Astra was second at 1,757 Elo.
+
+The [35-criterion rubric](https://contralabs.com/frontierdesign/rubric) lists Gestalt at 83 and GPT-6.2 Astra at 87. Gestalt and DeepSeek V4 Pro both display 1 on the rounded AI-pattern detector while their overall preference ranks sit at opposite ends. Use real task fit and a same-brief preference comparison alongside visual and interaction checks. A pattern score alone cannot establish a better design.
+
+The public announcement supports exploration and direction-setting before coding. The benchmark observes results and does not show which part of Gestalt's pipeline caused the preference lead. Contra separately documents moodboard exploration for its human reference designers. The design master in this skill applies those public ideas using readily inspectable design tokens and scope-specific standards.
+
+## Design system references
+
+- [Carbon Design System typography](https://www.carbondesignsystem.com/building-blocks/foundations/typography/type-sets) defines type roles as combinations of size, weight and line height and provides different sets for different contexts.
+- [U.S. Web Design System design tokens](https://designsystem.digital.gov/design-tokens/) documents palettes, typography, spacing and component application through reusable tokens. Its [spacing scale](https://designsystem.digital.gov/design-tokens/spacing-units/) groups common gaps into reusable values.
 
 ## Related design skills
 

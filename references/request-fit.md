@@ -14,6 +14,10 @@ Use the latest request and the existing product to define the work before drawin
 
 For a substantial task, make the link from requirement to design decision to verification explicit. Three fields are enough. For a narrow request, record the requested change and the adjacent behavior it touches.
 
+## Confirm the problem before choosing a design
+
+Use the existing screen, real content, or user evidence to establish what fails and what works. Test a plausible alternative explanation when it would change the design. Agree on the intended gain and a concrete regression condition before implementation. Use [Pre-build design review and design master](design-master.md) to record the decision.
+
 ## Turn priorities into design decisions
 
 Work from real content and actions. Decide what a person must see or do first, the evidence they need next, and what they can open on demand. Include essential controls and the intended order at relevant widths. Call out a genuine tradeoff, such as bringing trend data higher while preserving comfortable reading space for the summary.
@@ -29,7 +33,7 @@ For each high-priority item, write a short chain of **user need → information 
 ## Improve the result
 
 - Use the existing screen as evidence of strengths and weaknesses. Keep its effective choices in a revised design where they help the task. Make the improvement tangible through composition, writing, hierarchy, typography, imagery, or behavior. When a candidate loses a useful strength, revise the weak area and compare again.
-- Move toward a stronger in-scope design when the current candidate falls short. For substantial design work, present the improved representative screen for the user's confirmation before a full build, unless the user asked to build directly. When a limitation prevents verifying a change, show the best completed work, state the specific limitation, and identify which checks remain open.
+- Move toward a stronger in-scope design when the current candidate falls short. For substantial design work, establish the chosen design and design master before a full build. Use a representative study when visual evidence is needed or requested. Confirm the direction unless the user asked to build directly. When a limitation prevents verifying a change, show the best completed work, state the specific limitation, and identify which checks remain open.
 - Report the requested outcome, the visible improvement, and proof such as a matched capture or a tested interaction. Use “unverified” for visual quality or behavior proven only by a design description.
 
 ## Example: redesign an executive monthly report
@@ -38,7 +42,7 @@ The user wants a more finished executive report. The first read is this month's 
 
 | Priority and user need | Content or action | Design treatment | Observable check |
 | --- | --- | --- | --- |
-| First read: understand performance | Month, revenue, goal attainment, and business driver | Give revenue the strongest display type. Set the business driver next to it in the same summary, followed by its context. | At the same viewport and period, participants can identify the primary figure and state why it changed. |
+| First read: understand performance | Month, revenue, goal attainment, and business driver | Make revenue easy to locate through placement and proportion. Give the business driver sufficient type size, line spacing, and reading width in the same summary. | At the same viewport and period, participants can identify the primary figure and state why it changed. |
 | First action: see what needs a decision | Priority follow-up, owning team, and detail | Give the follow-up a distinct position within the summary and link to the full detail below. | Find the task and owner in the first view, then reach details from its link. |
 | Supporting evidence: check the trend | Six-month trend and business breakdown | Give these charts the next reading position. Use spacing and contrast that keep values legible as the charts move higher. | Compare the first view at the same size, then select a chart bar and verify its value. |
 | Report controls: change or share the period | Month selection, CSV, and print | Group the controls with the report period. Keep selected data and output in sync. | Change the month and verify that the screen and export use the selected period. |
