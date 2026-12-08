@@ -1,11 +1,12 @@
 ---
 name: gestalt-design-workflow
 description: "Explore distinct web or app design directions, select one based on the brief, then direct implementation through a concrete handoff and rendered review. Use for new websites, landing pages, web apps, substantial UI redesigns, web design direction, coding-agent design briefs, and design audits. Trigger explicitly when asked to use the Gestalt design workflow."
+license: MIT
 ---
 
 # Gestalt Design Workflow
 
-Use The Creativity Company's public explore-then-direct approach as the starting point for an independent Codex workflow. The phases, templates, and checks below are this skill's implementation. For evidence and source attribution, read [Sources](references/sources.md).
+Use The Creativity Company's public explore-then-direct approach as the starting point for a portable design workflow for coding agents. The phases, templates, and checks below are this skill's implementation. For evidence and source attribution, read [Sources](references/sources.md).
 
 ## 1. Establish the brief
 
@@ -27,7 +28,7 @@ Use The Creativity Company's public explore-then-direct approach as the starting
 ## 4. Direct implementation
 
 - Write a compact brief for the coding pass using [Handoff and review](references/handoff-and-review.md). Pin down content order, visual hierarchy, components and their states, assets, styling, responsive changes, accessibility, and acceptance checks.
-- Execute the brief in the current Codex session unless the user has authorized delegation. When another implementer is involved, pass the same brief and checks. Keep the direction stable unless testing reveals a concrete conflict with the user's goals.
+- Execute the brief in the current agent session unless the user has authorized delegation. When another implementer is involved, pass the same brief and checks. Keep the direction stable unless testing reveals a concrete conflict with the user's goals.
 - Reuse existing components and styling where they serve the direction. Make essential interactions work with the project's real state and data. Use existing project conventions for focus, errors, loading, and empty states.
 
 ## 5. Review the rendered result

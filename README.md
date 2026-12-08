@@ -1,6 +1,6 @@
 # Gestalt Design Workflow
 
-웹·앱 화면의 **디자인 방향 검토, 구현, 출시 전 검수**를 지원하는 Codex 스킬입니다. 신규 제작과 개편에서는 구조가 다른 디자인 안을 비교하고, 선택한 안을 구현에 필요한 작업 명세로 정리합니다.
+웹·앱 화면의 **디자인 방향 검토, 구현, 출시 전 검수**를 지원하는 범용 에이전트 스킬입니다. 신규 제작과 개편에서는 구조가 다른 디자인 안을 비교하고, 선택한 안을 구현에 필요한 작업 명세로 정리합니다.
 
 ## 작업 흐름
 
@@ -26,7 +26,15 @@ flowchart TD
 
 ## 사용 방법
 
-저장소를 내려받아 `SKILL.md`와 `references/`가 포함된 폴더를 Codex의 스킬 디렉터리에 추가합니다. 한 번만 적용하려면 Codex에 [SKILL.md](SKILL.md)를 읽고 작업을 진행하도록 요청합니다.
+[Agent Skills](https://agentskills.io/specification) 형식입니다. 저장소를 내려받아 `SKILL.md`와 `references/`가 포함된 `gestalt-design-workflow` 폴더를 복사합니다.
+
+| 도구 | 프로젝트 내 설치 위치 |
+| --- | --- |
+| Codex | `.agents/skills/gestalt-design-workflow/` |
+| Claude Code | `.claude/skills/gestalt-design-workflow/` |
+| Gemini CLI | `.gemini/skills/gestalt-design-workflow/` |
+
+스킬 자동 로딩을 지원하지 않는 도구에서는 [SKILL.md](SKILL.md)와 필요한 참고 문서를 읽고 작업에 적용하도록 요청합니다. `agents/openai.yaml`은 OpenAI 도구의 표시 이름과 호출 예시를 위한 선택 파일입니다.
 
 > 신규 예약 페이지의 디자인 방향을 비교하고, 기존 브랜드에 맞는 안을 구현해 주세요. 모바일과 데스크톱에서 예약 흐름을 확인해 주세요.
 
@@ -38,3 +46,7 @@ The Creativity Company가 공개한 Gestalt의 디자인 탐색과 구현 지시
 
 - [구현 명세 양식과 검수 기준](references/handoff-and-review.md)
 - [Gestalt 공식 발표·데모 및 벤치마크 출처](references/sources.md)
+
+## 라이선스
+
+[MIT 라이선스](LICENSE)를 적용합니다.
