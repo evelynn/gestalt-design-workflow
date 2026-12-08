@@ -60,6 +60,8 @@ At review, look at the full page first. If a dark backdrop and a high-chroma acc
 
 ## Compare and refine
 
+Use [Evaluate design results](evaluation-protocol.md) for matched comparisons or a multi-brief review. Compare composition and purpose alongside palette or typography. Use an independent review when asked to validate a high score and an eligible reviewer is available.
+
 1. For an existing screen, record the baseline before changing it when a preview is available. Compare the baseline and revision at the same viewport and state. For a new screen, compare the rendered result to the chosen design brief.
 2. Compare the visual result against the brief. Identify what draws attention first, what feels specific to the product, and what improved through color, typography, imagery, layout, or detail. Check the screen below the first fold or the equivalent downstream state, on desktop and mobile.
 3. Check for regressions: lost brand character, reduced useful information, weaker grouping, worse image crops, or a new repetitive visual treatment. Compare whether the prior screen handled each of those better. Retain the useful parts and refine the weakest visible area. Keep controls, focus, and the main flow intact.

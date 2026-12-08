@@ -78,6 +78,8 @@ The first-impression experiments by Tuch et al. found that visual complexity and
 
 ## Score the screen when comparison is requested
 
+The scale below supports detailed launch or usability checks. For visual finish, user friction, and design diversity on a 0–5 scale, use [Evaluate design results](evaluation-protocol.md#score-only-when-requested).
+
 Use the same task, viewport, page state, and checks for each version. Score each applicable criterion from 0 to 2 and attach evidence.
 
 | Criterion | Evidence to collect |
