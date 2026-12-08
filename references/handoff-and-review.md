@@ -12,7 +12,7 @@ Before the full build, mock up one representative screen per credible direction.
 - Render at matching widths and states with comparable visual fidelity. Describe the first focal point, the strongest detail carried over, and one visible change that solves the brief. Identify differences caused by a different use case separately.
 - Critique each rendered mockup before presenting it. Check the focal point, hierarchy, empty or crowded areas, wrapping, and whether the color, type, and layout fall into a recipe listed in [benchmark-review.md](benchmark-review.md), such as content boxed in cards or a cream surface with serif numerals and a terracotta accent. Revise and re-render until no material issue remains. Do not hand the user a known defect to find.
 - Compare the alternatives against the existing screen for hierarchy, contrast, rhythm, legibility, content retained, and finish. A compact table can serve an operations view while weakening the narrative of an executive report. Match the comparison to the user's intended task. Set aside weaker alternatives and keep the baseline as an available choice.
-- Recommend the strongest candidate, the baseline, or a specific combination. Name the visible gains and tradeoffs and ask the user to confirm or override. Record the choice and why the user preferred it in the brief.
+- Recommend the strongest in-scope refinement and explain the visible gains. When the baseline still serves the request better, identify the candidate's regression and revise it before presenting a recommendation. Use [Fit the design to the request](request-fit.md) to check that the same people can complete the same task across candidates. For substantial builds, record the user's choice and reasons before proceeding.
 - If the user says a mockup looks generic or AI-made, ask which part reads that way when it is unclear, and revise the mockup rather than adding rules to the full build.
 - After approval, extract the mockup's type scale, color roles, spacing, and component styles into one shared stylesheet or token set that the full build reuses.
 
@@ -25,7 +25,7 @@ Fill only fields relevant to the job. Use concrete constraints and references to
 - **Content hierarchy** — Wide-screen structure, narrow-screen reading order, headings and supporting content, and placement of the primary action.
 - **Visual system** — Existing tokens or explicit display and body type, color roles, spacing, alignment, and image treatment. Identify supplied or licensed assets by path. Specify the intended crop or placement, component finish, and how visual rhythm changes across sections. Use honest labels and copy.
 - **Components and interactions** — Name the pieces to reuse or build. Specify input, keyboard and focus behavior, and data and states relevant to the feature.
-- **Acceptance checks** — Name the intended visible improvement and the useful behavior or character to preserve. Specify how to inspect composition, layout, and the user flow in the relevant viewports and states.
+- **Acceptance checks** — Map essential requirements to a design decision and observable result. Include the visible improvement and behavior to preserve. In mockups, distinguish represented controls and states from tested behavior.
 
 Example micro-brief for a course page:
 
