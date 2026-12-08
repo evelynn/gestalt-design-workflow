@@ -1,6 +1,6 @@
 # Benchmark-based design review
 
-Use this reference while comparing design directions and when reviewing a build for launch. Treat a repeated visual device as a cue to inspect its purpose. Report a defect when the screen shows a concrete loss of clarity, usability, accessibility, or trust.
+Use this reference to review the chosen design and before launch. Develop the visual concept using [Visual direction and finish](visual-direction.md). Treat a repeated visual device as a cue to inspect its purpose. Report a defect when the screen shows a concrete loss of clarity, usability, accessibility, or trust. Preserve meaningful visual character, contrast, and information when repairing a pattern.
 
 ## How to read the benchmark
 
