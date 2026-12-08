@@ -1,6 +1,6 @@
 ---
 name: gestalt-design-workflow
-description: "Explore distinct web or app design directions, select one based on the brief, then direct implementation through a concrete handoff and rendered review. Use for new websites, landing pages, web apps, substantial UI redesigns, web design direction, coding-agent design briefs, and design audits. Trigger explicitly when asked to use the Gestalt design workflow."
+description: "Explore distinct web or app design directions, select one based on the brief, then direct implementation through a concrete handoff and rendered review. Use for new websites, landing pages, web apps, substantial UI redesigns, web design direction, coding-agent design briefs, and design audits using benchmark-backed pattern and usability checks. Trigger explicitly when asked to use the Gestalt design workflow."
 license: MIT
 ---
 
@@ -22,7 +22,7 @@ Use The Creativity Company's public explore-then-direct approach as the starting
 
 ## 3. Decide
 
-- Compare options against the brief, especially the clarity of the user path, suitability to the brand and audience, feasibility, accessibility, and responsive behavior.
+- Compare options against the brief, especially the clarity of the user path, suitability to the brand and audience, feasibility, accessibility, and responsive behavior. Use [Benchmark-based design review](references/benchmark-review.md) to inspect repeated visual choices and weigh their effect on the task.
 - Name the chosen direction and its decisive tradeoff. When the user asked for implementation, choose within scope and continue. When the user asked only for options, an audit, or a chance to approve the direction, stop at the corresponding deliverable.
 
 ## 4. Direct implementation
@@ -37,4 +37,5 @@ Use The Creativity Company's public explore-then-direct approach as the starting
 - For audits, reproduce the reported viewport and state first. For clipping or overflow, identify the first affected element and its nearest constraining ancestor. Anchor the most consequential issues in a route, component, selector, or viewport. Give concise evidence and a repair. Honor a review-only scope.
 - During launch review, follow the primary action through each visible step and compare its label with what actually happens. Use a safe test state for actions that submit real data or create a commitment. If an action cannot be exercised safely, mark its outcome unverified.
 - Compare the visual weight of the primary action and its essential information with surrounding cards, borders, badges, and labels. Flag decoration when it competes with the main task. Keep elements that clarify category, sequence, affordance, or grouping. See [the launch checklist](references/handoff-and-review.md#launch-review) for evidence and examples.
+- Apply [Benchmark-based design review](references/benchmark-review.md) during launch reviews and broad audits. Address task blockers, misleading outcomes, and accessibility barriers ahead of stylistic repetition. Score versions on the reference's common criteria only when the user requests a scored comparison. Report unverified criteria.
 - Fix issues within scope and recheck affected states. Report what was implemented, the evidence collected, and any checks the environment could not run. No external model or special installation is required for this workflow.

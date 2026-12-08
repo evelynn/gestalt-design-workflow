@@ -15,6 +15,10 @@ Public material checked on 2026-12-08.
 - [Frontier Design rubric](https://contralabs.com/frontierdesign/rubric) is the benchmark's execution-quality reference. Consult it for detailed reviews. This skill uses observable checks and does not reproduce the benchmark's scoring system.
 - [DesignBench release record](https://designbench.com/releases/) documents the public announcement on December 2, 2026. [Rohtext launch coverage](https://rohtext.de/ki/gestalt-enttarnt-ben-south-enthullt-design-ki) corroborates the high-level division between design exploration and coding.
 
+## User impact and review scoring
+
+[Benchmark-based design review](benchmark-review.md) documents its source snapshot and citations for visual complexity, usability, accessibility, and deceptive patterns. Its optional comparison score evaluates observed screen issues on the same criteria across versions.
+
 ## Scope of this implementation
 
 Gestalt's public contribution here is the explore-then-direct approach. The comparison criteria, two-to-three option default, handoff format, and rendered verification steps are authoring decisions for this portable skill. The benchmark contributes evaluation ideas and examples. Neither source establishes a required option count or a fixed list of forbidden elements for the Gestalt model. The implementation has no dependency on Gestalt model access, API credentials, or internal prompts.

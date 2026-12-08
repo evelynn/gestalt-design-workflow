@@ -32,6 +32,8 @@ Example micro-brief for a course page:
 
 ## Launch review
 
+Use [Benchmark-based design review](benchmark-review.md) for pattern evidence, severity, and an optional comparison score.
+
 | Check | What to verify |
 |---|---|
 | Action label and outcome | Activate the primary control in a safe test state. Compare its visible label with the next screen or state, and verify what the user has actually completed. Check relevant errors and confirmations. If “Reserve” only selects a date, label the control “Select date” or make the later reservation step explicit. Record the label, actual outcome, route or selector, and whether the flow was exercised. Mark a live outcome unverified when only source inspection or a mock is available. |
