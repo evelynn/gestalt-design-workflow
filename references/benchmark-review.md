@@ -17,7 +17,38 @@ Ask what meaning or affordance the device adds. Keep it when the answer is visib
 | Habitual italic emphasis in hero text | In the article's benchmark results, Kimi K3.1 Pro used it on 51% of pages and GPT-6 Astra (ultra) on 43%. None of the human references in that report used it. | Remove emphasis that does not change how the sentence should be read. Keep italics with a clear editorial, semantic, or brand purpose. |
 | Most content put in cards | The reported rates were 97% for Gemini 4 Argon, 94% for Gemini 4 Carbon, and 86% for Muse Spark 1.3. The article gives model figures for this example. | Use spacing or headings to group static content. Keep boundaries for selectable objects, comparisons, or meaningful units that need separation. |
 
-The article also reports model-specific habits, including repeated link arrows, slogan-only headings, faux technical readouts, and tilted visuals. Inspect them when they appear repeatedly. A real external-link indicator, a meaningful status, or a deliberately composed image can serve a clear purpose. For product copy, check whether a person can tell what the product does, how it works, and what happens next.
+## Additional patterns measured in the benchmark
+
+These observations compare the named model's pages with other model pages in the research article. They do not measure how many people disliked a device. Use the rates to decide where to inspect, then assess the effect on this screen.
+
+| Pattern | Observed frequency | Look for | Improve it when it interferes |
+| --- | --- | --- | --- |
+| Arrows repeated on links and buttons | Horizontal arrows appeared on 96% of Claude Fable 5.2 pages vs. 46% for other labs. Diagonal arrows appeared on 94% of GPT-6 Astra pages vs. 12% elsewhere. | In a list, every row, link, and button ends in an arrow. A diagonal arrow also marks internal actions, so it no longer identifies external links. | Use a clear verb or destination name and a consistent link style. Keep an arrow where it describes a direction, a disclosure, or a genuinely external destination. |
+| Slogan-only headings | Most headings used short, parallel slogans on 55% of GPT-6.1 Sol pages vs. 4% for other labs. | Skim the page by headings alone. Several sections use variations of a benefit slogan and the reader cannot distinguish pricing, features, or instructions. | Name the subject or outcome of each section, such as “예약 가능 시간”. Keep a campaign tagline where it has a distinct role. |
+| Benefits without an explanation | GPT-6.1 Sol explained the benefit without describing how the product works on 68% of pages vs. 11% for other labs. | The opening promises speed or ease but omits who uses it, what the user provides, or what happens next. | Add the smallest verifiable explanation of the workflow, such as selecting a date and reviewing the booking details. Use real constraints and data. |
+| Marketing sections styled as system readouts | Gemini 4 Argon used technical-readout styling on 91% of pages vs. 35% elsewhere. | Fake statuses, figure references, counters, or system metadata appear in a section about a product benefit. They may look live or factual. | Keep real status and telemetry where users rely on them. Use a plain heading, example, or product image for an explanation. Remove fabricated readings. |
+| Layers of tiny labels | Gemini 4 Argon used three or more levels of small text beneath a heading on 78% of its pages. The article provides the model figure here. | An eyebrow, badge, caption, and metadata line each ask for attention before the useful detail. At narrow widths they wrap into extra rows. | Consolidate the labels into a clear title and meaningful supporting text. Preserve important status, price, and constraints at a readable size. |
+| Tilted cards, devices, and stickers | Kimi K3.1 Pro used tilted elements on 68% of pages vs. 28% for other labs. | A rotated product preview obscures text, overlaps the main action, or clips at narrow widths. | Straighten the preview or place the decoration outside the reading path. Retain deliberate angles if the product remains legible and the composition works at target widths. |
+| Hero text dominates supporting details | A headline taller than four times the body text appeared on all Kimi K3.1 Pro pages in the article vs. 62% elsewhere. | A title wraps into several lines, crowds out the explanation or button, or clips with zoom or long labels. | Check wrapping and the position of useful content on supported screens. Use a responsive heading size and allow content to flow naturally. A large headline can work when it still leaves room for the task. |
+| Center alignment across every section | DeepSeek V4 Pro centered every section heading on 44% of its pages vs. 1% of other labs' pages. | Long sections, forms, or comparable rows have inconsistent reading starts because each block is centered. | Align headings, fields, and comparison rows to stable reading edges. Keep centered treatment where it serves a short introduction or another deliberate composition. |
+
+## Inspect the parts users interact with
+
+Use the following as practical review cases. They are derived from usability and accessibility guidance in the sources below. Contra's model percentages do not apply to these cases.
+
+| Case | How to reproduce and what to change |
+| --- | --- |
+| Several controls look equally primary | At the original entry point, identify the next action. If several filled buttons, banners, or fixed bars compete, preserve the intended primary action and reduce the visual weight of optional actions. Keep genuine choices similarly visible. |
+| A decorative element looks clickable | Compare controls with nearby badges, cards, and icons. Try keyboard and pointer navigation in a safe preview. Give real controls a clear affordance or remove the false affordance from static content. |
+| Tiny, low-contrast text carries essential terms | Inspect the actual text and rendered background, including gradients and image overlays. Measure contrast and test zoom and reflow. Put price, availability, limits, and warnings where users make the decision. |
+| A sticky bar, modal, or animation hides progress | Follow the task at narrow widths and with keyboard navigation. Check whether sticky controls cover the current input or focus, and whether motion delays reading or blocks interaction. Adjust placement and let content remain usable. |
+| The form loses work or gives an unusable error | In a safe test state, try invalid input, loading, and recovery. Check that the error identifies the affected field, explains the repair, and retains input where appropriate. |
+| The action overpromises or omits a commitment | Trace the button through its next screen and confirmation. Check whether a price, fee, renewal, availability limit, or consent is clear before the action. Report the observed label and resulting state. |
+| A page promises content that is missing | Follow the visible links and controls. Check for placeholder text, unusable tabs, sample data presented as real, or missing success and empty states. Finish the flow or remove the unsupported promise. |
+
+### Worked example
+
+A booking page repeats “Available dates” above its own heading, adds `01` and `02` to unrelated sections, and labels date selection “Reserve”. At 375 px, a fixed-width row also clips the control. Prioritize the clipping and misleading label. Then remove the duplicated heading and ornamental indices where they contribute no information. Keep numbering if the interface genuinely guides users through sequential booking steps. Record the label, observed status, viewport, and whether verification came from a browser, code, or simulation.
 
 ## User friction and trust
 
