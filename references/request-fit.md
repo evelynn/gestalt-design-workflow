@@ -14,6 +14,12 @@ Use the latest request and the existing product to define the work before drawin
 
 For a substantial task, make the link from requirement to design decision to verification explicit. Three fields are enough. For a narrow request, record the requested change and the adjacent behavior it touches.
 
+## Turn priorities into design decisions
+
+Work from real content and actions. Decide what a person must see or do first, the evidence they need next, and what they can open on demand. Include essential controls and the intended order at relevant widths. Call out a genuine tradeoff, such as bringing trend data higher while preserving comfortable reading space for the summary.
+
+For each high-priority item, write a short chain of **user need → information or action → design treatment → check**. Design treatment means a concrete choice about placement, type, contrast, spacing, grouping, or interaction. Choose the most expressive treatment that serves the task and fits the product. Before drawing or coding, be able to explain what leads, what supports it, and why that hierarchy serves the user's purpose.
+
 ## Keep the same job across options
 
 - Compare candidates with the same audience, primary task, scope, relevant data, and UI state. A structural change earns its place through a better result on that same task.
@@ -30,11 +36,11 @@ For a substantial task, make the link from requirement to design decision to ver
 
 The user wants a more finished executive report. The first read is this month's result and why it changed. The next step is to see what needs a decision. Existing month switching, chart exploration, and export are part of the report's workflow.
 
-| Requirement | Design choice | Observable check |
-| --- | --- | --- |
-| Identify the result and explain it | Pair the primary number with the actual business driver in one visual group. Keep the value, unit, period, and comparison visible. | At the same viewport and month, the number leads and the explanation is immediately adjacent. |
-| Identify the next decision | Place the known follow-up close to the executive summary and link to its detail. Preserve owners and action content supplied by the product. | Can the reader find the priority and reach its details without searching a new page? |
-| Preserve reporting workflow | Carry over the period control, chart interaction, and export/print affordances into the implemented candidate. | Change the month, select a chart point, and verify that export uses the selected period. |
-| Improve the first view | Use spacing, contrast, and hierarchy to fit context and a useful view of the trend into the same viewport. | Compare the two rendered screens at the same size and verify that the added context remains readable. |
+| Priority and user need | Content or action | Design treatment | Observable check |
+| --- | --- | --- | --- |
+| First read: understand performance | Month, revenue, goal attainment, and business driver | Give revenue the strongest display type. Set the business driver next to it in the same summary, followed by its context. | At the same viewport and period, participants can identify the primary figure and state why it changed. |
+| First action: see what needs a decision | Priority follow-up, owning team, and detail | Give the follow-up a distinct position within the summary and link to the full detail below. | Find the task and owner in the first view, then reach details from its link. |
+| Supporting evidence: check the trend | Six-month trend and business breakdown | Give these charts the next reading position. Use spacing and contrast that keep values legible as the charts move higher. | Compare the first view at the same size, then select a chart bar and verify its value. |
+| Report controls: change or share the period | Month selection, CSV, and print | Group the controls with the report period. Keep selected data and output in sync. | Change the month and verify that the screen and export use the selected period. |
 
 A finance ledger can serve a separate lookup task. Evaluate it as a distinct brief when the user asks for that mode.
