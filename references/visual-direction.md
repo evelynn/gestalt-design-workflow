@@ -1,12 +1,22 @@
 # Visual direction and finish
 
-Use this guide when designing a new screen, substantially reworking a page, or improving its visual quality. Perform the launch and usability checks in [Benchmark-based design review](benchmark-review.md) once the design has a clear direction.
+Use this guide for new screens, redesigns, and visual refinement. Aim for a screen the intended audience can read, use, and recognize as belonging to the product. Assess the rendered aesthetic on the full requested surface. Run launch checks in [Benchmark-based design review](benchmark-review.md) when relevant.
 
 ## Start with the product
 
 - Describe the audience, the decision the screen serves, and the character the product should communicate. Inspect supplied assets, brand tokens, real content, and the existing screen if available. Write down the visual feature worth preserving and the most consequential visual weakness.
 - Choose a focal point that carries product information. A real product view, a well-composed brand photograph, a readable data visualization, or a typographic composition anchored in the offer can each work. Use supplied or permitted assets and show actual product content where representative. When no suitable asset exists, use the content and available design tools to build a coherent composition.
 - Draw references from context when available. Describe the useful property in concrete terms, such as a strong type scale, a disciplined crop, or an asymmetric grid. Create an original design with its own content and proportions.
+
+## Choose the kind of improvement that fits the screen
+
+| What you observe | Design response |
+| --- | --- |
+| Flat, generic, or interchangeable with another product | Find the piece of content or imagery that tells this product's story. Give it a defined role in the layout. Use typography, a crop, a product view, or a data treatment that makes the screen recognizable. |
+| Visually busy and hard to scan | Reassign emphasis by task. Keep useful depth, status, controls, imagery, and branding. Use grouping or spacing where it gives readers a clearer route through the information. |
+| Clean but empty or unfinished | Recover useful content and detail. Refine line breaks, align edges, integrate assets, and finish controls and states. Add only elements justified by the brief. |
+| Dense but appropriate for the task | Improve scan paths, ordering, and state feedback. Maintain visible data and comparison structure. Let the most important state stand out through proportion, type, or color. |
+| Visually expressive and already coherent | Keep the existing character. Refine the weakest section or state and support smaller widths without neutralizing the design. |
 
 ## Specify visible choices
 
@@ -19,13 +29,14 @@ Use this guide when designing a new screen, substantially reworking a page, or i
 | Rhythm and finish | Section pacing, alternating density where it fits, alignment, spacing, and typography or image details that create continuity |
 | Interaction | The main action and its placement, accessible feedback, and any transitions that help explain a change in state |
 
-Plan a specific visual improvement for each important weakness. If repeated cards flatten the hierarchy, replace their grouping with a deliberate composition, such as one editorial feature paired with a compact detail column. Keep cards where a boundary identifies independent or selectable objects. Match the ambition and detail to the requested scope.
+Plan a concrete improvement for each material weakness. A catalog can gain craft from stronger product crops and clearer comparison rows while keeping its cards. A dashboard can improve through readable density and aligned numbers. A landing page may benefit from a compelling first-screen image or product view. Match the treatment to the actual task. Avoid swapping one common recipe for another by checking the new screen against the same product story, not a favored palette or layout.
 
 ## Compare and refine
 
 1. For an existing screen, record the baseline before changing it when a preview is available. Compare the baseline and revision at the same viewport and state. For a new screen, compare the rendered result to the chosen design brief.
-2. Identify what draws attention first, whether the typography and assets work together, and whether the layout communicates a recognizable product or brand. Check spacing, cropping, alignment, text wrapping, and interaction states on desktop and mobile.
-3. Keep useful detail. If the only visible change is fewer boxes or labels, return to the diagnosed weakness and adjust composition, type, or assets before reporting an implementation complete. Describe the improvement and the evidence. Mark a visual check unverified when the screen could not be rendered.
+2. Compare the visual result against the brief. Identify what draws attention first, what feels specific to the product, and what improved through color, typography, imagery, layout, or detail. Check the screen below the first fold or the equivalent downstream state, on desktop and mobile.
+3. Check for regressions: lost brand character, reduced useful information, weaker grouping, worse image crops, or a new repetitive visual treatment. Compare whether the prior screen handled each of those better. Retain the useful parts and refine the weakest visible area. Keep controls, focus, and the main flow intact.
+4. Report the concrete visible difference and the evidence, such as the changed focal point, improved crop, or stronger scan path. Mark visual verification unavailable when no rendering is possible. Describe a preference as design judgment until supported by feedback from the intended audience.
 
 ## Example
 

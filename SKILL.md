@@ -1,42 +1,37 @@
 ---
 name: gestalt-design-workflow
-description: "Design or improve web and app screens through visual direction, implementation, and rendered critique. Use for new sites, landing pages, web apps, visual polish, UI redesigns, design briefs, and audits. Develop a distinct visual direction from the product and use benchmark patterns during review. Trigger explicitly when asked to use the Gestalt design workflow."
+description: "Design, implement, or refine web and app screens for a polished visual result that fits the product and audience. Use for landing pages, brand and product UI, dashboards, redesigns, design direction, visual polish, and design critique or launch review. Turn a product-specific visual direction into working UI and refine it against the rendered screen."
 license: MIT
 ---
 
 # Gestalt Design Workflow
 
-Use The Creativity Company's public explore-then-direct approach as the starting point for a portable design workflow for coding agents. The phases, templates, and checks below are this skill's implementation. For evidence and source attribution, read [Sources](references/sources.md).
+The goal is a visually compelling, coherent, and usable screen for the intended audience. Judge design quality by the brief, the product's character, and the rendered result. Treat visual density and simplicity as design choices. Use [Visual direction and finish](references/visual-direction.md) as the main design guide. Use benchmark pattern observations only as review prompts when relevant. See [Sources](references/sources.md).
 
-## 1. Establish the brief
+## 1. Read the brief and the existing screen
 
-- Identify the page or flow, intended audience, primary user action, content and assets available, and functional constraints. For existing products, inspect the relevant screens, component primitives, design tokens, and actual user flow. Preserve the product's established conventions and behavior where the brief calls for it.
-- When asked to make an existing screen look better, identify the visual problem and what should carry the product's identity. When implementation is requested, make the chosen changes in the project. A review-only request calls for findings and proposed changes.
-- Treat absent business claims, metrics, testimonials, and logos as unavailable. Work with supplied content or clearly identified sample data when the user requests a demo.
-- Resolve reversible gaps with stated assumptions. Ask only when the missing input materially changes the requested outcome or authority to act.
+- Establish the audience, the main task, the desired character, the available content and assets, and required behavior. Inspect existing product screens, brand tokens, and comparable states. Ask only when context is needed to proceed safely or to resolve a material ambiguity.
+- For existing work, capture or inspect the baseline when possible. Name one thing that already works, one design weakness, and the visible change that would improve it. Preserve meaningful information, controls, brand features, and relevant density. Base factual content on the brief or actual product data.
+- Follow the requested scope. Implement when asked to build, redesign, or improve. Deliver findings and proposed changes for review-only requests. Keep narrow fixes focused.
 
-## 2. Explore design directions
+## 2. Develop and choose a visual direction
 
-- Read [Visual direction and finish](references/visual-direction.md) for new builds, redesigns, and visual polish. Explore two or three viable directions for a new page or substantial redesign. Give each a different composition or reading order, a visual focus, a typography and asset treatment, and a reason it suits the audience.
-- For a localized design change, compare two targeted approaches when they materially change the result. Keep the existing direction for routine fixes and user-specified changes. In an audit, reserve concepts for issues where a targeted fix leaves the core problem unresolved.
-- Use the supplied brand, content, assets, and real workflows as constraints. Use references to inform composition and usability and develop an original design. See [Handoff and review](references/handoff-and-review.md) for the direction-card format.
+- For substantial work, explore two or three options that differ in composition, reading order, or interaction. Explain how each option serves this product. Decide what should attract the eye, how typography and imagery support it, and what the next section or state should communicate.
+- Choose the direction for audience fit, visual character, craft, clarity, and feasibility. For refinement, decide whether the screen needs clearer organization, richer visual treatment, restraint, or a combination in specific areas. Allow product-appropriate richness, including photography, color, expressive type, or dense information.
+- Ground the direction in the actual product, its content, or distinctive assets. Test whether a change of brand name alone would make the same concept fit an unrelated product. If so, make a more specific decision about layout, the main artifact, or how information is presented. Draw on the user's visual references when available. Follow the required visual scope and device sizes.
 
-## 3. Decide
+## 3. Implement the direction
 
-- Compare options on clarity, brand fit, distinctiveness appropriate to the product, and feasibility. Choose the direction that best communicates the offer through its composition, type, content, and assets. Use the benchmark when reviewing the chosen design.
-- Name the chosen direction and its decisive tradeoff. When the user asked for implementation, choose within scope and continue. When the user asked only for options, an audit, or a chance to approve the direction, stop at the corresponding deliverable.
+- Use [Handoff and review](references/handoff-and-review.md) to set the composition, hierarchy, assets, responsive behavior, and acceptance checks. For substantial work, define a visible improvement expected in the final screen. For a multi-section page or flow, specify how the design continues beyond the first screen. Use a sketch, sectional reference, or prototype when it helps and the tools support it.
+- Implement the brief in the current agent session. Use existing components and styling where they serve it. Keep required actions, data, and relevant loading, empty, error, and success states working. Preserve the selected direction through implementation and adapt it where tested constraints require.
 
-## 4. Direct implementation
+## 4. Critique and refine the rendered screen
 
-- Write a compact brief using [Handoff and review](references/handoff-and-review.md). Specify the visible composition change, main visual focus, type hierarchy, image or product treatment, rhythm across sections, responsive behavior, and acceptance checks. Preserve useful detail and craft. When removing a repeated device that gave structure or contrast, give that role to a specific layout, heading, image, or typographic decision.
-- Execute the brief in the current agent session unless the user has authorized delegation. When another implementer is involved, pass the same brief and checks. Keep the direction stable unless testing reveals a concrete conflict with the user's goals.
-- Reuse existing components and styling where they serve the direction. Make essential interactions work with the project's real state and data. Use existing project conventions for focus, errors, loading, and empty states.
+- When rendering is available, inspect the screen at matching desktop and mobile widths and in matching states. Compare a redesign with the baseline and a new build with the chosen concept. Inspect the full requested surface. Judge the focal point, hierarchy, alignment, typography, asset integration, density, and detail. Use deliberate before/after evidence.
+- Identify the most important visible shortcoming and refine it within the request. For broad design improvements, evaluate the visual benefit of each removal and the page's overall character. A polished result may require improving imagery, composition, contrast, type, spacing, or components. Give any removed grouping or emphasis a clear replacement when the content still needs it.
+- Test the primary flow and affected states, including keyboard access, feedback, clipping, and reflow. In the final report, name concrete visible changes and evidence. Mark browser checks and user preference as unverified when unavailable.
 
-## 5. Review the rendered result
+## 5. Run launch or pattern checks as relevant
 
-- For builds or visual improvements, use a running preview when available. Compare the initial and revised screen at the same narrow and wide widths, or compare a new build against its chosen direction. Check whether the focal point, hierarchy, brand character, and composition match the brief. If the screen merely lost elements or still looks generic, revise the composition, type, or assets within scope and recheck. Exercise the primary flow and test clipping, overflow, keyboard access, and affected states.
-- For audits, reproduce the reported viewport and state first. For clipping or overflow, identify the first affected element and its nearest constraining ancestor. Anchor the most consequential issues in a route, component, selector, or viewport. Give concise evidence and a repair. Honor a review-only scope.
-- During launch review, follow the primary action through each visible step and compare its label with what actually happens. Use a safe test state for actions that submit real data or create a commitment. If an action cannot be exercised safely, mark its outcome unverified.
-- Compare the visual weight of the primary action and its essential information with surrounding cards, borders, badges, and labels. Flag decoration when it competes with the main task. Keep elements that clarify category, sequence, affordance, or grouping. See [the launch checklist](references/handoff-and-review.md#launch-review) for evidence and examples.
-- Apply [Benchmark-based design review](references/benchmark-review.md) during launch reviews and broad audits. Address task blockers, misleading outcomes, and accessibility barriers ahead of stylistic repetition. Score versions on the reference's common criteria only when the user requests a scored comparison. Report unverified criteria.
-- Fix issues within scope and recheck affected states. Report what was implemented, the evidence collected, and any checks the environment could not run. No external model or special installation is required for this workflow.
+- For launch/readiness reviews or explicit pattern audits, use [Benchmark-based design review](references/benchmark-review.md). Record a pattern finding only when its use creates an observable problem here. Keep conventions that support meaning, brand, navigation, or comparison. Treat stylistic observations without a demonstrated issue as optional.
+- Prioritize task blockers, misleading results, and accessibility barriers. Trace control labels to actual outcomes in a safe test state. For explicit scored comparisons, use the reference's common criteria and report unverified items. Treat frequency and count as context for review.

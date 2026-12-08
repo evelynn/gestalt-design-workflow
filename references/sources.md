@@ -15,6 +15,14 @@ Public material checked on 2026-12-08.
 - [Frontier Design rubric](https://contralabs.com/frontierdesign/rubric) is the benchmark's execution-quality reference. Consult it for detailed reviews. This skill uses observable checks and does not reproduce the benchmark's scoring system.
 - [DesignBench release record](https://designbench.com/releases/) documents the public announcement on December 2, 2026. [Rohtext launch coverage](https://rohtext.de/ki/gestalt-enttarnt-ben-south-enthullt-design-ki) corroborates the high-level division between design exploration and coding.
 
+## Related design skills
+
+- [Anthropic Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) contributed the approach of deriving visual identity from the actual subject, audience, and brief.
+- [OpenAI Frontend App Builder](https://github.com/openai/plugins/blob/main/plugins/build-web-apps/skills/frontend-app-builder/SKILL.md) informed the checks for a complete visual surface and comparison of the implemented screen with a chosen visual concept.
+- [Impeccable](https://impeccable.style/docs/) informed the choice of targeted refinement based on the particular issue, including typography, hierarchy, color, layout, visual emphasis, and polish.
+
+The workflow and its wording are maintained here and run without those tools installed.
+
 ## User impact and review scoring
 
 [Benchmark-based design review](benchmark-review.md) documents its source snapshot and citations for visual complexity, usability, accessibility, and deceptive patterns. Its optional comparison score evaluates observed screen issues on the same criteria across versions.

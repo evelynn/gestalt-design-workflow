@@ -1,14 +1,14 @@
 # Benchmark-based design review
 
-Use this reference to review the chosen design and before launch. Develop the visual concept using [Visual direction and finish](visual-direction.md). Treat a repeated visual device as a cue to inspect its purpose. Report a defect when the screen shows a concrete loss of clarity, usability, accessibility, or trust. Preserve meaningful visual character, contrast, and information when repairing a pattern.
+Use this reference for launch review or when the user explicitly requests a pattern audit. During design and refinement, work from [Visual direction and finish](visual-direction.md). A pattern's frequency gives review context. Only propose a change when it improves this screen's clarity, use, or visual craft. Compare the proposed change with the current treatment and preserve meaningful visual character, contrast, and information.
 
 ## How to read the benchmark
 
 Contra Labs reports expert head-to-head preference (Elo), execution checks (Design Critique Rubric), and an AI-likeness estimate (Slop Detector). Read each on its own scale. The published research snapshot shows Gestalt at 1,928 Elo and an 89% expert win rate. Designer references scored 73.6 on execution checks and won 74% of their pairwise votes (425 of 574). The human-reference AI-likeness score was 0.9, while the model range was 1.2–66. DeepSeek V4 Pro had one of the lowest AI-likeness scores and the lowest preference ranking in that snapshot, with unfinished pages noted by the authors. Use these results to test design craft, execution, and task completion independently. The figures below use the [published research article](https://contralabs.com/research/frontier-design-benchmark) as accessed on 2026-12-09. The [live rubric](https://contralabs.com/frontierdesign/rubric) may show a later evaluation round.
 
-## Patterns to avoid by default
+## Pattern observations for review
 
-Ask what meaning or affordance the device adds. Keep it when the answer is visible in the design.
+Ask what meaning, affordance, or visual role the device adds. Keep it when that role supports the brief. Check that a proposed replacement does not create a different generic look or a less finished screen.
 
 | Pattern | What the source measured | When to change it |
 | --- | --- | --- |

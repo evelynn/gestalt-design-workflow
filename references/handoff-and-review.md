@@ -13,7 +13,7 @@ Fill only fields relevant to the job. Use concrete constraints and references to
 - **Content hierarchy** — Wide-screen structure, narrow-screen reading order, headings and supporting content, and placement of the primary action.
 - **Visual system** — Existing tokens or explicit display and body type, color roles, spacing, alignment, and image treatment. Identify supplied or licensed assets by path. Specify the intended crop or placement, component finish, and how visual rhythm changes across sections. Use honest labels and copy.
 - **Components and interactions** — Name the pieces to reuse or build. Specify input, keyboard and focus behavior, and data and states relevant to the feature.
-- **Acceptance checks** — Include observable conditions for content, layout and the primary user flow, with viewport or state where it matters.
+- **Acceptance checks** — Name the intended visible improvement and the useful behavior or character to preserve. Specify how to inspect composition, layout, and the user flow in the relevant viewports and states.
 
 Example micro-brief for a course page:
 
